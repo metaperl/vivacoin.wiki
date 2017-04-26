@@ -8,3 +8,7 @@ Well the primary thing preventing consolidation is the price of Crowns. Right no
 
 We balance Financial Responsibility with Social Responsibility. People who play by the rules are rewarded with stability. People who try to violate the rules, are rewarded with enormous financial uncertainty and an enormous risk of loss. 
 
+# How different from Master Nodes
+
+ masternodes only make more coin and only for sale into the general market. Mints can mint negative amounts of coin, and are only allowed to sell excess coins into the general market when the price can support it. 
+
