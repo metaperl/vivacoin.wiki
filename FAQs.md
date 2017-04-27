@@ -8,7 +8,29 @@ Well the primary thing preventing consolidation is the price of Crowns. Right no
 
 We balance Financial Responsibility with Social Responsibility. People who play by the rules are rewarded with stability. People who try to violate the rules, are rewarded with enormous financial uncertainty and an enormous risk of loss. 
 
+#  other attempts to create honest money in the USA (e-gold, liberty dollars) have led to jailing of the founders. The VIVAconomy borrows directly from the fractional reserve lending model the US Government uses. What assures us that there will not be severe action taken against VIVA leading to shutting down the entire system? 
+
+Vivacoin is not based in the USA. It's international, with ties to Mexico, but many other countries as well. Not only this, but it's an immortal blockchain, and cannot be censored. 
+
 # How different from Master Nodes
 
- masternodes only make more coin and only for sale into the general market. Mints can mint negative amounts of coin, and are only allowed to sell excess coins into the general market when the price can support it. 
+* masternodes only make more coin and only for sale into the general market. Mints can mint negative amounts of coin, and are only allowed to sell excess coins into the general market when the price can support it. 
+* each Crown Holder gets ONE vote regardless of the number of Crowns he or she posseses 
+
+# What's a VIVA retiree? 
+
+* someone who's stake in the VIP has reached maturity and decides to start drawing out their 24 viva each day 
+* that is the Vivo how has changed from compounding mode to withdrawal mode in their "liquidity account" (savings account)
+
+## So one could go in and out of being a retiree by changing their status back and forth? 
+yes, once your stake reaches a certain level (i believe) - think you can switch once a week 
+
+# Why are they not mentioning the VIVA project on the Hyperledger page? https://www.hyperledger.org/about/members 
+
+Because we aren't part of their foundation yet. It costs money to join and we decided to use what money we have to just make the best product we can. 
+
+# I want to be able to explain this beast of a project to other people. In the simplest way possible what are the steps one needs to take in order to be able to earn the $127 a day by being apart of the VIVAconomy ? 
+
+"living wage while you do what you love in a world where there are no jobs". 
+
 
