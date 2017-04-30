@@ -33,4 +33,13 @@ Because we aren't part of their foundation yet. It costs money to join and we de
 
 "living wage while you do what you love in a world where there are no jobs". 
 
+> traveling salesman sounds like proof of work, i.e, something that's hard to compute, but then I keep hearing about proof of authority, I find this confusing
+
+Proof of work is a misnomer. In bitcoin world Proof of Work is just a mechanism to control blockchain spam and there isn't any real work going on. Yes something occurred and it looks impressive, but the fact is that it really exists to regulate the rate at which blocks enter the network and it's not particularly useful beyond that.
+
+By contrast, Traveling Salesman is actual work. But the only thing it does is provide settlement. Each mint is repsonsible for it's own internal state and consensus is achieved by proving the authority to perform a given transaction by presenting a certificate delegating said authority to you, signed by someone who had authority to give it to you.
+
+> you discuss an ATM netowrk in the whitepaper this will be built by whom ?
+
+http://nwnoticias.com/#!/noticias/dolares-bitcoins-pesos
 
