@@ -43,3 +43,10 @@ By contrast, Traveling Salesman is actual work. But the only thing it does is pr
 
 http://nwnoticias.com/#!/noticias/dolares-bitcoins-pesos
 
+> Since I have VIP, will I be getting some sort of disbursement of VIVA once per hour? Or must the account be in retirement mode not withdrawal mode? http://prntscr.com/f2pvy0
+
+Has to be in retirement mode and the account has to be a year old to enter that. This prevents people from doing huge cash grabs and just walking away. The only exception are AR recipients, but that system doesn't come into play until Q42017
+  
+The compounding effects on VIP kick in once a week. It only applies to VIP not on the market during that time.
+
+
