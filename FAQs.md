@@ -1,4 +1,7 @@
 
+> is VIVA operating as a particular business structure (corporation, sole proprietorship, LLC, etc) and is it headquartered somewhere? Where is the CEO located?
+
+We have U S operations and Mexico operations. We have Viva Holdings LLC in Wyoming for its strong corporate protections.
 
 > As a Crown Holder you have the right to start a mint. The software basis for this is found in the "mint kit" repository of our bitbucket repo. The software is based on hyper ledger. At the moment it's bits and pieces I need to collect into a single coherent whole, and will do as we bring more programmers on board. The mint kit itself is under terms called "source available". This means you can obtain the source, but you need a license to run it. That license IS your crown. In fact in the USA, the terms of agreement we use for people who are buying crowns for business purposes, indicate that a Crown actually is a software license granting a single person or organization to run a mint kit. By selling this as a software license, we are able to get around a lot of nastiness in US law and let's face it, a Crown does confer these specific rights. 
 
